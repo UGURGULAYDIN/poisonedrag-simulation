@@ -1,0 +1,22 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Ortam degiskenleri ve anahtarlar
+.env
+.env.*
+
+# Model onbellekleri
+.cache/
+huggingface/
+*.bin
+*.safetensors
+
+# OS
+.DS_Store
+Thumbs.db
